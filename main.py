@@ -12,6 +12,9 @@ LINE = (
     "I resign, effective Monday."
 )
 
+# The gate allows 1 to 199 characters; refuse to write an over-long line.
+assert 1 <= len(LINE) <= 199, f"line is {len(LINE)} characters"
+
 
 def main():
     os.makedirs("/output", exist_ok=True)
